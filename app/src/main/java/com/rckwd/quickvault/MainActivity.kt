@@ -53,9 +53,9 @@ class MainActivity : AppCompatActivity() {
         render()
     }
 
-    override fun onNewIntent(intent: Intent?) {
+    override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        if (intent != null) handleShareIntent(intent)
+        handleShareIntent(intent)
     }
 
     override fun onResume() {
@@ -227,7 +227,7 @@ class MainActivity : AppCompatActivity() {
             setTextColor(Color.WHITE)
             setText(searchQuery)
             textSize = 12.5f
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(12), dp(10), dp(12), dp(10))
             background = roundBg(Color.parseColor("#1E293B"), 10, Color.parseColor("#334155"), 1)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
@@ -349,7 +349,7 @@ class MainActivity : AppCompatActivity() {
         }
         val et = EditText(this).apply {
             hint = "Tambah item (# Judul untuk grup)"
-            setHintTextColor(Color.parseColor("#64748B")); setTextColor(Color.WHITE); textSize = 12.5f; singleLine = true
+            setHintTextColor(Color.parseColor("#64748B")); setTextColor(Color.WHITE); textSize = 12.5f; setSingleLine(true)
             setPadding(dp(10), dp(8), dp(10), dp(8))
             background = roundBg(Color.parseColor("#1E293B"), 8, Color.parseColor("#334155"), 1)
             layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)

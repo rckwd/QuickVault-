@@ -413,7 +413,7 @@ class FloatingVaultService : Service() {
             setTextColor(Color.WHITE)
             setText(searchQuery)
             textSize = 12f
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(10), dp(7), dp(10), dp(7))
             background = roundBg(Color.parseColor("#1E293B"), 8, Color.parseColor("#334155"), 1)
             layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
@@ -567,7 +567,7 @@ class FloatingVaultService : Service() {
             setHintTextColor(Color.parseColor("#64748B"))
             setTextColor(Color.WHITE)
             textSize = 12f
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(8), dp(6), dp(8), dp(6))
             background = roundBg(Color.parseColor("#1E293B"), 8, Color.parseColor("#334155"), 1)
             layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
@@ -756,7 +756,7 @@ class FloatingVaultService : Service() {
             setHintTextColor(Color.parseColor("#64748B"))
             setTextColor(Color.WHITE)
             textSize = 12f
-            singleLine = true
+            setSingleLine(true)
             setPadding(dp(10), dp(8), dp(10), dp(8))
             background = roundBg(Color.parseColor("#1E293B"), 8, Color.parseColor("#334155"), 1)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
